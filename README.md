@@ -12,7 +12,7 @@
 
 ![Draft quotation created from a customer email](docs/images/demo-happy-path.png)
 
-## The business problem
+## The Bussiness Problem
 
 Sales teams repeatedly copy information from emails into their ERP:
 
